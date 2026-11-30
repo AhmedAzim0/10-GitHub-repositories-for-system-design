@@ -1,3 +1,7 @@
+# 10 GitHub repositories that actually make system design less overwhelming
+
+![System Design](10%20repo%20for%20system%20design.webp)
+
 Most "learn system design" advice is just a vague list of topics: load
 balancers, caching, queues, databases, sharding... then you're expected
 to somehow connect the dots.
