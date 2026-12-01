@@ -60,6 +60,6 @@ My suggested order:
 -   Add the ML and agentic repositories if you're working on AI
     products.
 
-The key is not to binge-read repositories. Pick one system each week,
+The key is not to binge-read repositories. **Pick one system each week**,
 define requirements, estimate traffic/storage, sketch components,
 identify bottlenecks, and explain your trade-offs.
